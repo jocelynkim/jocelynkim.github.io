@@ -42,6 +42,7 @@ google_analytics:
 url: https://www.shinji.zone
 blog: https://www.shinji.zone/blog
 about: https://www.shinji.zone/about
+rss: https://www.shinji.zone/feed.xml
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)

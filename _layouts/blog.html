@@ -24,6 +24,8 @@
             <div class="title"><a class="title" href="/"><span class="icon star" alt="✦"></span>　{{ page.title }}　<span class="icon star" alt="✦"></span></a></div><br>
             <div id="main" role="main" class="container">
               {{ content }}
+              <a href="{{ site.rss }}"><reallink><span class="icon rss" alt="RSS"></span> RSS</reallink></a>
+              <br>
               <a href="/"><reallink><span class="icon home" alt="Home"></span> Back</reallink></a>
             </div>
           </div>
@@ -37,6 +39,7 @@
               <a href="{{ site.url }}"><span class="icon home" alt="Home"></span></a>
               <a href="{{ site.blog }}"><span class="icon blog" alt="Blog"></span></a>
               <a href="{{ site.about }}"><span class="icon question" alt="About"></span></a>
+              <a href="{{ site.rss }}"><span class="icon rss" alt="RSS"></span></a>
             </span>
             <span class="right">
               <a href="mailto:{{ site.footer-links.email }}"><span class="icon email" alt="Email"></span></a>
