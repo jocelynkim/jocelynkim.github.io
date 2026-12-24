@@ -1,22 +1,20 @@
 ---
 layout: post
 title: new game! metamorphosis
+description: queer vampire game jam 2026 devlog
 ---
 
-queer vampire game jam 2026 devlog
-
-<br>
-<center><falselink>I finally made a freaking game</falselink></center>
+<h3><center><falselink>I finally made a freaking game</falselink></center></h3>
 
 I made a visual novel about a terrible vampire lady and her many, many batgirl lovers over thousands of years! I think this is my first finished game project that I released publicly in like seven years... what the heck. I should probably do this more often, huh.
 
 <iframe frameborder="0" src="https://itch.io/embed/4292505?linkback=true" width="552" height="167"><a href="https://jocelyn.itch.io/metamorphosis">Metamorphosis by shinji</a></iframe>
 
-<div class="imgContainer fade-in">
+<center><div class="imgContainer fade-in">
 	<img class="photo" src="/images/blog/2026/metamorphosis_ss1.png">
 	<img class="photo" src="/images/blog/2026/metamorphosis_ss2.png">
 	<img class="photo" src="/images/blog/2026/metamorphosis_ss3.png">
-</div>
+</div></center>
 
 Originally I was planning on making something that I could submit to the <a href="https://itch.io/jam/swakjam-2026">Sealed With A Kiss Jam</a> and the <a href="https://itch.io/jam/queer-vampire-game-jam-2026">Queer Vampire Game Jam</a>, but I realized that I had too much stuff I wanted to add to make the first deadline. So I ended up only submitting to the Queer Vampire Game Jam, which was more fitting thematically in the end. 🧛🩸🦇
 
@@ -31,9 +29,9 @@ I started off with some vague ideas:
 For a while I was like "haha. how interesting :)" and I drafted out the character ideas/designs pretty quickly, and set up the Ren'Py project... And then for a couple weeks I didn't really do much besides rotate the characters and scenarios in my brain... 
 
 <br>
-<center><falselink>In-progress stuff</falselink></center>
+<h3><center><falselink>In-progress stuff</falselink></center></h3>
 
-<div class="imgContainer fade-in">
+<center><div class="imgContainer fade-in">
 	<img class="photo" src="/images/blog/2026/metamorphosis6.jpg">
 	<img class="photo" src="/images/blog/2026/metamorphosis4.jpg">
 </div>
@@ -42,7 +40,7 @@ For a while I was like "haha. how interesting :)" and I drafted out the characte
 <div class="imgContainer fade-in">
 	<img class="photo" width="50%" src="/images/blog/2026/metamorphosis5.jpg">
 </div>
-<div class="caption">My first sketch of Kururu, a Siberian bat living in Hokkaido, Japan. At some point in the game, the vampire gifts her traditional Ainu garments from a local village.</div>
+<div class="caption">My first sketch of Kururu, a Siberian bat living in Hokkaido, Japan. At some point in the game, the vampire gifts her traditional Ainu garments from a local village.</div></center>
 
 I think it was a good time to let the ideas ferment. Game jams that are like a month-ish long are perfect for me, because I like to be able to slow down and take time to think. If I try to push through on ideas too quickly I feel like I end up getting lost, and I end up scrapping the idea before doing anything interesting with it. (also, I don't feel super pressured, so I can still go out and do fun things with my friends without feeling guilty about not constantly working on my game. it's important to go outside and cherish the precious time with your friends!)
 
@@ -116,7 +114,7 @@ For some reason I spent a full night painstakingly translating a song's lyrics f
 </details>
 
 <br>
-<center><falselink>Process and tools</falselink></center>
+<h3><center><falselink>Process and tools</falselink></center></h3>
 
 My overarching goal was to re-learn <a href="https://www.renpy.org/">Ren'Py</a> and get a feel for how to structure a project and pace things through art/transitions. I hadn't touched it since I was in college, but it was surprisingly easy to jump into! Ren'Py feels like a breath of fresh air after primarily using Unity for the past 10 years. It's so nice to use an engine and have competent documentation and vibrant community resources that don't feel so grifty. And it's so nice when basic functions just.... work, out-of-the-box, exactly how I expect them to. Amazing!!!
 
@@ -124,10 +122,10 @@ Process-wise, I used Procreate on my iPad to draw everything, and <a href="https
 
 I think it was a little crazy of me to write over 18,000 words for this game jam so I'm looking forward to doing something less text-heavy for my next project. Maybe in the next game I make everyone will communicate in caveman grunts. 
 
-<div class="imgContainer fade-in">
+<center><div class="imgContainer fade-in">
 	<img class="photo" src="/images/blog/2026/githubcontributions.png">
 </div>
-<div class="caption">look at all the green at the end!!! can I keep my 2026 looking healthy and green??</div>
+<div class="caption">look at all the green at the end!!! can I keep my 2026 looking healthy and green??</div></center>
 
  I'd love to make another visual novel-style game in Ren'Py in the future, but for my next project I'll probably try out a different game genre and engine. Maybe Godot? It seems like the community resources have really stepped up recently.
 
@@ -137,17 +135,17 @@ I think it was a little crazy of me to write over 18,000 words for this game jam
  Making games that are smaller, cheaper, rougher around the edges, and more freaky and niche is really good, actually.
 
 <br>
-<center><falselink>Unused ideas graveyard</falselink></center>
+<h3><center><falselink>Unused ideas graveyard</falselink></center></h3>
 
 So one of my starting ideas in this game jam was the desire to use GUI/character art to visually enforce the passage of time. Originally I wanted to have three distinct settings - ancient Eastern Europe, medieval Korea (Cheongok), medieval Japan (Hokkaido), and finally modern America (Chicago). Each setting would have a unique GUI and the Vampire characters' attire would change accordingly. In the end, that got pared down to two settings and basically two GUI styles.
 
 Maybe I'll try to revisit that idea again. It might be fun to make a PC-98-esque game that has over-the-top GUI elements... like this game I randomly came across - <a href="https://www.pc98.org/bgsaori.html">「究極変幻バトルギャルさおり」 Ultimate Transformation Battle Girl Saori (1995)</a>. 
 
-<div class="imgContainer fade-in">
+<center><div class="imgContainer fade-in">
 	<img class="photo" width="40%" src="/images/blog/2026/bgsaori2.png">
 	<img class="photo" width="40%" src="/images/blog/2026/bgsaori3.png">
 </div>
-<div class="caption">There are loads of awesome PC-98 games with super intricate and beautiful interfaces out there, but this one's bright simplicity made me think of Tamagotchi's egg designs. Cute!</div>
+<div class="caption">There are loads of awesome PC-98 games with super intricate and beautiful interfaces out there, but this one's bright simplicity made me think of Tamagotchi's egg designs. Cute!</div></center>
 
 Another idea I had was incorporating found-footage aspects, which is one of my favorite genres as of late. I wanted to set up a very specific kind of spooky vibe, but eventually I realized that I didn't actually want to go through with it because:
 - I had to spend a considerable amount of time creating assets with the right amount of "realness". Social media with a bunch of unique users posting messages... A news report clip... A pile of cheesy occult magazines with articles... 
@@ -159,7 +157,7 @@ Another idea I had was incorporating found-footage aspects, which is one of my f
 Anyway, I couldn't make it work for this project, but I'd love to give it a shot someday!
 
 <br>
-<center><falselink>Found-footage/mockumentary media yapping corner</falselink></center>
+<h3><center><falselink>Found-footage/mockumentary media yapping corner</falselink></center></h3>
 
 Speaking of which, there are some total bangers in the genre that have been coming out recently!
 
