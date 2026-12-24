@@ -133,6 +133,19 @@ p {
   margin: 15px 0;
 }
 
+code {
+  font-family: monospace;
+  background-color: #f4f4f4;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+pre code {
+  display: block;
+  padding: 12px;
+  overflow-x: auto; /* Adds a horizontal scrollbar for long lines */
+}
+
 /* ===================
     Hyperlink styling
    =================== */
