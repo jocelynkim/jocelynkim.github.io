@@ -2,7 +2,7 @@
 layout: blog
 title: blog
 ---
-<h1>Blogpost Archive ({{ site.posts | size }})</h1>
+<h1>Archive ({{ site.posts | size }})</h1>
 <!---
 fix height, view scrollbar, and bottom bar display
 -->
